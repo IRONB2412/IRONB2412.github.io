@@ -11,6 +11,9 @@
   .game { border: 1px solid #e6e2f2; border-radius: 12px; padding: 16px; margin-top: 24px; }
   .game h2 { margin: 0 0 4px; font-size: 1.2rem; }
   .game p { margin: 0 0 8px; }
+  .game .head { display: flex; align-items: center; gap: 12px; }
+  .game .head img { width: 56px; height: 56px; border-radius: 13px; }
+  .play img { width: 180px; display: block; margin: 8px 0; }
 </style>
 </head>
 <body>
@@ -18,8 +21,9 @@
 <p class="muted">Mobile games</p>
 
 <div class="game">
-  <h2>Roll Rush</h2>
+  <div class="head"><img src="rollrush/icon.png" alt=""><h2><a href="rollrush/">Roll Rush: 3D Ball Runner</a></h2></div>
   <p>Steer your ball through endless candy-colored tracks, across 12 worlds.</p>
+  <a class="play" data-package="com.ironbcorporation.rollrush" href="https://play.google.com/store/apps/details?id=com.ironbcorporation.rollrush"><img src="img/google-play-badge.png" alt="Get it on Google Play"></a>
   <a href="rollrush/privacy_policy.html">Privacy policy</a>
 </div>
 
@@ -36,5 +40,6 @@
 </div>
 
 <p class="muted" style="margin-top:32px">Contact: <a href="mailto:support.ironbcorp@gmail.com">support.ironbcorp@gmail.com</a></p>
+<script src="play.js"></script>
 </body>
 </html>
