@@ -3,50 +3,95 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IronBCorporation – Mobile Games: Roll Rush and more</title>
-<meta name="description" content="IronBCorporation makes free casual mobile games for Android, including Roll Rush: 3D Rolling Ball Run. Download our games on Google Play.">
+<title>IronBCorporation – Mobile Games: Roll Rush, Jelly Hop and more</title>
+<meta name="description" content="IronBCorporation is an independent game studio making free casual games, including Roll Rush: 3D Rolling Ball Run, Jelly Hop and Orbit Hop.">
 <link rel="canonical" href="https://ironb2412.github.io/">
+<link rel="icon" href="img/logo/appicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0f1a2e">
 <meta property="og:title" content="IronBCorporation – Mobile Games">
+<meta property="og:description" content="Free casual games you play with one finger.">
+<meta property="og:url" content="https://ironb2412.github.io/">
 <meta property="og:image" content="https://ironb2412.github.io/rollrush/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"IronBCorporation","url":"https://ironb2412.github.io/","logo":"https://ironb2412.github.io/rollrush/icon.png","email":"support.ironbcorp@gmail.com"}
+{"@context": "https://schema.org", "@type": "Organization", "name": "IronBCorporation", "url": "https://ironb2412.github.io/", "logo": "https://ironb2412.github.io/img/logo/appicon.svg", "email": "support.ironbcorp@gmail.com", "sameAs": ["https://www.youtube.com/@IronBCorporation", "https://www.youtube.com/@IronBCorporationClips", "https://www.instagram.com/ironbcorporation/", "https://www.threads.com/@ironbcorporation", "https://x.com/ironbcorp_M", "https://discord.gg/qtZwnerJt"]}
 </script>
-<style>
-  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; line-height: 1.6; color: #2b2340; background: #fff; }
-  h1 { font-size: 1.8rem; margin-bottom: 0; }
-  .muted { color: #6b6385; }
-  .game { border: 1px solid #e6e2f2; border-radius: 12px; padding: 16px; margin-top: 24px; }
-  .game h2 { margin: 0 0 4px; font-size: 1.2rem; }
-  .game p { margin: 0 0 8px; }
-  .game .head { display: flex; align-items: center; gap: 12px; }
-  .game .head img { width: 56px; height: 56px; border-radius: 13px; }
-  .play img { width: 180px; display: block; margin: 8px 0; }
-</style>
+<link rel="preload" href="img/fonts/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<h1>IronBCorporation</h1>
-<p class="muted">Mobile games</p>
+<header class="top"><div class="wrap">
+  <a class="logo" href="./"><img src="img/logo/studio.svg" width="700" height="216" alt="IronB Game Studio home"></a>
+  <nav aria-label="Main"><a href="#games">Games</a><a href="#studio">Studio</a><a href="#follow">Follow</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Games you play with one finger</h1>
+    <p>We make free, colorful casual games. Easy to start, hard to put down.</p>
+    <div class="actions"><a class="btn" href="#games">See our games</a></div>
+  </div>
+  <div class="fan">
+    <img src="rollrush/img/smash.webp" width="540" height="960" alt="Roll Rush: smash the wall for x10">
+    <img src="jellyhop/img/hop.webp" width="540" height="960" alt="Jelly Hop: hold, release, hop">
+    <img src="orbithop/img/phone.webp" width="540" height="960" alt="Orbit Hop: tap to launch">
+  </div>
+</div></section>
 
-<div class="game">
-  <div class="head"><img src="rollrush/icon.png" alt=""><h2><a href="rollrush/">Roll Rush: 3D Rolling Ball Run</a></h2></div>
-  <p>Steer your ball through endless candy-colored tracks, across 12 worlds.</p>
-  <a class="play" data-package="com.ironbcorporation.rollrush" href="https://play.google.com/store/apps/details?id=com.ironbcorporation.rollrush"><img src="img/google-play-badge.png" alt="Get it on Google Play"></a>
-  <a href="rollrush/privacy_policy.html">Privacy policy</a>
+<div id="games">
+<section class="band rollrush"><div class="wrap">
+  <a class="art" href="rollrush/"><img src="rollrush/img/feature.webp" width="1024" height="500" alt="Roll Rush, 3D ball runner"></a>
+  <div>
+    <h2>Roll Rush</h2>
+    <p>Steer your ball down sky tracks, dodge saws and spikes, then smash the finish wall for up to x10 coins. 300 levels in 12 worlds.</p>
+    <div class="actions"><a class="play" data-package="com.ironbcorporation.rollrush" href="https://play.google.com/store/apps/details?id=com.ironbcorporation.rollrush"><img src="img/google-play-badge.png" alt="Get it on Google Play"></a><a class="more" href="rollrush/">About the game</a></div>
+  </div>
+</div></section>
+
+<section class="band flip jellyhop"><div class="wrap">
+  <a class="art" href="jellyhop/"><img src="jellyhop/img/feature.webp" width="1024" height="500" loading="lazy" alt="Jelly Hop, a cube of mint jelly hopping between sky islands"></a>
+  <div>
+    <h2>Jelly Hop</h2>
+    <p>Hold to charge, release to hop. Bounce a jelly across floating sky islands in endless levels.</p>
+    <div class="actions"><a class="btn" href="jellyhop/">Meet the jellies</a><span class="soon">Coming soon to Google Play</span></div>
+  </div>
+</div></section>
+
+<section class="band orbithop"><div class="wrap">
+  <a class="art" href="orbithop/"><img src="orbithop/img/play.webp" width="1024" height="506" loading="lazy" alt="Orbit Hop: a comet ready to launch between glowing planets"></a>
+  <div>
+    <h2>Orbit Hop</h2>
+    <p>Tap to hop a blazing comet from planet to planet through endless space. It runs right in your browser.</p>
+    <div class="actions"><a class="btn" href="orbithop/">Play now</a></div>
+  </div>
+</div></section>
 </div>
 
-<div class="game">
-  <h2>Orbit Hop</h2>
-  <p>Tap to hop a blazing comet from planet to planet through endless space.</p>
-  <a href="orbithop/">Play</a> · <a href="orbithop/privacy_policy.html">Privacy policy</a>
-</div>
+<section class="studio" id="studio"><div class="wrap">
+  <img class="logo" src="img/logo/corporation.svg" width="516" height="396" loading="lazy" alt="IronB Corporation">
+  <div>
+    <h2>An independent studio</h2>
+    <p>IronBCorporation makes small games with simple controls: one finger, short levels, and no account to create. You can start playing in seconds and stop whenever your bus arrives.</p>
+    <p>Found a bug, or have an idea for a game? Write to <a href="mailto:support.ironbcorp@gmail.com">support.ironbcorp@gmail.com</a>.</p>
+  </div>
+</div></section>
 
-<div class="game">
-  <h2>Jelly Hop</h2>
-  <p>Hold to charge, release to hop: bounce a cute jelly across floating islands in endless levels.</p>
-  <a href="jellyhop/privacy_policy.html">Privacy policy</a>
-</div>
-
-<p class="muted" style="margin-top:32px">Contact: <a href="mailto:support.ironbcorp@gmail.com">support.ironbcorp@gmail.com</a></p>
+<section class="follow" id="follow"><div class="wrap">
+  <h2>Follow the studio</h2>
+  <ul class="social">
+    <li><a href="https://www.youtube.com/@IronBCorporation" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M5 4h14a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H5a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4Zm4.700 4.500v7l6-3.500-6-3.500Z"/></svg><span><b>YouTube</b><span>@IronBCorporation</span></span></a></li>
+    <li><a href="https://www.youtube.com/@IronBCorporationClips" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M5 4h14a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H5a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4Zm4.700 4.500v7l6-3.500-6-3.500Z"/></svg><span><b>YouTube Clips</b><span>@IronBCorporationClips</span></span></a></li>
+    <li><a href="https://www.instagram.com/ironbcorporation/" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7 1h10a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H7a6 6 0 0 1-6-6V7a6 6 0 0 1 6-6Zm0 2.2A3.8 3.8 0 0 0 3.200 7v10A3.8 3.8 0 0 0 7 20.8h10a3.8 3.8 0 0 0 3.800-3.800V7A3.8 3.8 0 0 0 17 3.200H7ZM12 6.300a5.700 5.700 0 1 1 0 11.400 5.700 5.700 0 0 1 0-11.400Zm0 2.200a3.500 3.500 0 1 0 0 7 3.500 3.500 0 0 0 0-7Z"/><circle cx="18" cy="6" r="1.400"/></svg><span><b>Instagram</b><span>@ironbcorporation</span></span></a></li>
+    <li><a href="https://www.threads.com/@ironbcorporation" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="19" text-anchor="middle" font-size="23" font-weight="700" font-family="system-ui,sans-serif">@</text></svg><span><b>Threads</b><span>@ironbcorporation</span></span></a></li>
+    <li><a href="https://x.com/ironbcorp_M" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.250h3.308l-7.227 8.260 8.502 11.240H16.170l-5.214-6.817L4.990 21.750H1.680l7.730-8.835L1.254 2.250H8.080l4.713 6.231zm-1.161 17.520h1.833L7.084 4.126H5.117z"/></svg><span><b>X</b><span>@ironbcorp_M</span></span></a></li>
+    <li><a href="https://discord.gg/qtZwnerJt" rel="me noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.370a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.250a18.270 18.270 0 0 0-5.487 0 12.640 12.640 0 0 0-.617-1.250.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.370a.070.070 0 0 0-.032.028C.533 9.046-.320 13.580.099 18.058a.082.082 0 0 0 .031.056 19.900 19.900 0 0 0 5.993 3.030.078.078 0 0 0 .084-.028 14.090 14.090 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .077-.010c3.928 1.793 8.180 1.793 12.062 0a.074.074 0 0 1 .078.009c.120.099.246.198.373.292a.077.077 0 0 1-.006.128 12.299 12.299 0 0 1-1.873.891.077.077 0 0 0-.041.107c.360.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.029 19.839 19.839 0 0 0 6.002-3.030.077.077 0 0 0 .032-.055c.500-5.177-.838-9.674-3.549-13.660a.061.061 0 0 0-.031-.029ZM8.020 15.331c-1.183 0-2.157-1.086-2.157-2.419s.955-2.419 2.157-2.419c1.210 0 2.176 1.095 2.157 2.419 0 1.333-.955 2.419-2.157 2.419Zm7.975 0c-1.183 0-2.157-1.086-2.157-2.419s.955-2.419 2.157-2.419c1.210 0 2.176 1.095 2.157 2.419 0 1.333-.946 2.419-2.157 2.419Z"/></svg><span><b>Discord</b><span>IronB Games server</span></span></a></li>
+  </ul>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 IronBCorporation · <a href="mailto:support.ironbcorp@gmail.com">support.ironbcorp@gmail.com</a></span>
+  <nav aria-label="Footer"><a href="rollrush/privacy_policy.html">Roll Rush privacy</a><a href="jellyhop/privacy_policy.html">Jelly Hop privacy</a><a href="orbithop/privacy_policy.html">Orbit Hop privacy</a></nav>
+</div></footer>
 <script src="play.js"></script>
 </body>
 </html>

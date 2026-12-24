@@ -15,50 +15,67 @@
 <meta property="og:url" content="https://ironb2412.github.io/rollrush/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
-<style>
-  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: linear-gradient(160deg, #2a1650, #5b2a9a 55%, #ff5a8a); color: #fff; min-height: 100vh; }
-  main { max-width: 520px; margin: 0 auto; padding: 32px 20px 48px; text-align: center; }
-  .icon { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
-  h1 { margin: 16px 0 4px; font-size: 1.9rem; }
-  .tag { margin: 0 0 20px; opacity: .9; }
-  .preview { width: 100%; border-radius: 14px; box-shadow: 0 8px 28px rgba(0,0,0,.35); }
-  .badge img { width: 240px; margin: 24px 0 8px; }
-  .inapp-hint { background: rgba(0,0,0,.3); border-radius: 10px; padding: 10px 12px; font-size: .9rem; }
-  ul { text-align: left; display: inline-block; margin: 16px 0; padding-left: 20px; }
-  footer { font-size: .85rem; opacity: .8; margin-top: 24px; }
-  footer a { color: #fff; }
-</style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Roll Rush?", "acceptedAnswer": {"@type": "Answer", "text": "Roll Rush: 3D Rolling Ball Run is a free 3D rolling ball game for Android by IronBCorporation. You steer a ball down sky tracks with one finger, dodge traps, chain close-call combos and smash the finish wall for up to x10 coins."}}, {"@type": "Question", "name": "Is Roll Rush free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Roll Rush is free to download and play on Google Play, with ads and an optional Remove Ads purchase."}}, {"@type": "Question", "name": "How many levels does Roll Rush have?", "acceptedAnswer": {"@type": "Answer", "text": "300 levels across 12 worlds, from Candy Sky to Rainbow Road, with a boss level at the end of every world."}}, {"@type": "Question", "name": "Where can I download Roll Rush?", "acceptedAnswer": {"@type": "Answer", "text": "On Google Play: https://play.google.com/store/apps/details?id=com.ironbcorporation.rollrush"}}, {"@type": "Question", "name": "What games is Roll Rush like?", "acceptedAnswer": {"@type": "Answer", "text": "Roll Rush is a casual ball run and 3D runner game, for players who enjoy rolling ball games, sky ball games and one-finger arcade runners."}}]}
 </script>
+<link rel="preload" href="../img/fonts/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../site.css">
 </head>
-<body>
+<body class="game rollrush">
+<header class="top"><div class="wrap">
+  <a class="logo" href="../"><img src="../img/logo/studio.svg" width="700" height="216" alt="IronB Game Studio home"></a>
+  <nav aria-label="Main"><a href="../#games">Games</a><a href="../#studio">Studio</a><a href="../#follow">Follow</a></nav>
+</div></header>
 <main>
-  <img class="icon" src="icon.png" alt="Roll Rush icon">
-  <h1>Roll Rush: 3D Rolling Ball Run</h1>
-  <p class="tag">Steer. Dodge. Smash the wall!</p>
-  <img class="preview" src="preview.jpg" alt="Roll Rush gameplay: dodge traps, 12 worlds, smash to x10">
-  <a class="play badge" data-package="com.ironbcorporation.rollrush" href="https://play.google.com/store/apps/details?id=com.ironbcorporation.rollrush">
-    <img src="../img/google-play-badge.png" alt="Get it on Google Play">
-  </a>
-  <p class="inapp-hint" hidden>Store not opening? Tap ⋮ at the top right, then "Open in browser".</p>
-  <p>Roll Rush is a free 3D rolling ball game for Android. Steer a glowing ball down tracks in the sky with one finger, dodge saws, spikes and crates, chain close calls into combos and smash the finish wall for up to x10 coins.</p>
-  <iframe style="width:100%;aspect-ratio:16/9;border:0;border-radius:14px" src="https://www.youtube-nocookie.com/embed/WGOmMR79lm0" title="Roll Rush gameplay video" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-  <ul>
-    <li>300 levels in 12 worlds, from Candy Sky to Rainbow Road</li>
-    <li>A boss level at the end of every world</li>
-    <li>12 worlds, each with its own traps</li>
-    <li>Power-ups: Rocket, Giant Ball, Magnet and more</li>
-    <li>Short levels, perfect for quick breaks</li>
-  </ul>
-  <h2 style="margin-top:28px">Roll Rush FAQ</h2>
-  <h3 style="margin:14px 0 4px;font-size:1rem">What is Roll Rush?</h3><p style="margin:0">Roll Rush: 3D Rolling Ball Run is a free 3D rolling ball game for Android by IronBCorporation. You steer a ball down sky tracks with one finger, dodge traps, chain close-call combos and smash the finish wall for up to x10 coins.</p>
-  <h3 style="margin:14px 0 4px;font-size:1rem">Is Roll Rush free?</h3><p style="margin:0">Yes. Roll Rush is free to download and play on Google Play, with ads and an optional Remove Ads purchase.</p>
-  <h3 style="margin:14px 0 4px;font-size:1rem">How many levels does Roll Rush have?</h3><p style="margin:0">300 levels across 12 worlds, from Candy Sky to Rainbow Road, with a boss level at the end of every world.</p>
-  <h3 style="margin:14px 0 4px;font-size:1rem">Where can I download Roll Rush?</h3><p style="margin:0">On Google Play: https://play.google.com/store/apps/details?id=com.ironbcorporation.rollrush</p>
-  <h3 style="margin:14px 0 4px;font-size:1rem">What games is Roll Rush like?</h3><p style="margin:0">Roll Rush is a casual ball run and 3D runner game, for players who enjoy rolling ball games, sky ball games and one-finger arcade runners.</p>
-  <footer><a href="privacy_policy.html">Privacy policy</a> · <a href="../">More games</a> · IronBCorporation</footer>
+<section class="intro"><div class="wrap">
+  <div>
+    <img class="icon" src="icon.png" alt="">
+    <h1>Roll Rush: 3D Rolling Ball Run</h1>
+    <p class="tag">Steer. Dodge. Smash the wall!</p>
+    <div class="actions"><a class="play" data-package="com.ironbcorporation.rollrush" href="https://play.google.com/store/apps/details?id=com.ironbcorporation.rollrush"><img src="../img/google-play-badge.png" alt="Get it on Google Play"></a></div>
+    <p class="inapp-hint" hidden>Store not opening? Tap ⋮ at the top right, then "Open in browser".</p>
+  </div>
+  <img class="feature" src="preview.jpg" width="960" height="540" alt="Roll Rush gameplay: dodge traps, 12 worlds, smash to x10">
+</div></section>
+
+<div class="shots" tabindex="0" role="region" aria-label="Screenshots">
+  <img src="img/steer.webp" width="540" height="960" loading="lazy" alt="Steer with one finger">
+  <img src="img/dodge.webp" width="540" height="960" loading="lazy" alt="Dodge saws and spikes">
+  <img src="img/smash.webp" width="540" height="960" loading="lazy" alt="Smash the wall for x10">
+  <img src="img/boss.webp" width="540" height="960" loading="lazy" alt="12 worlds, 12 bosses">
+  <img src="img/worlds.webp" width="540" height="960" loading="lazy" alt="From Candy Sky to Lava Forge">
+  <img src="img/shop.webp" width="540" height="960" loading="lazy" alt="Collect 36 balls and 6 trails">
+  <img src="img/rewards.webp" width="540" height="960" loading="lazy" alt="Daily rewards and spin wheel">
+  <img src="img/stars.webp" width="540" height="960" loading="lazy" alt="300 levels: get 3 stars">
+</div>
+
+<section class="about"><div class="wrap">
+  <div>
+    <h2>Roll down the sky</h2>
+    <p>Roll Rush is a free 3D rolling ball game for Android. Steer a glowing ball down tracks in the sky with one finger, dodge saws, spikes and crates, chain close calls into combos and smash the finish wall for up to x10 coins.</p>
+    <ul><li>300 levels in 12 worlds, from Candy Sky to Rainbow Road</li><li>A boss level at the end of every world</li><li>12 worlds, each with its own traps</li><li>Power-ups: Rocket, Giant Ball, Magnet and more</li><li>Short levels, perfect for quick breaks</li></ul>
+  </div>
+  <div><iframe class="video" src="https://www.youtube-nocookie.com/embed/WGOmMR79lm0" title="Roll Rush gameplay video" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+</div></section>
+
+<section class="faq"><div class="wrap">
+  <h2>Roll Rush FAQ</h2>
+  <h3>What is Roll Rush?</h3>
+  <p>Roll Rush: 3D Rolling Ball Run is a free 3D rolling ball game for Android by IronBCorporation. You steer a ball down sky tracks with one finger, dodge traps, chain close-call combos and smash the finish wall for up to x10 coins.</p>
+  <h3>Is Roll Rush free?</h3>
+  <p>Yes. Roll Rush is free to download and play on Google Play, with ads and an optional Remove Ads purchase.</p>
+  <h3>How many levels does Roll Rush have?</h3>
+  <p>300 levels across 12 worlds, from Candy Sky to Rainbow Road, with a boss level at the end of every world.</p>
+  <h3>Where can I download Roll Rush?</h3>
+  <p>On Google Play: https://play.google.com/store/apps/details?id=com.ironbcorporation.rollrush</p>
+  <h3>What games is Roll Rush like?</h3>
+  <p>Roll Rush is a casual ball run and 3D runner game, for players who enjoy rolling ball games, sky ball games and one-finger arcade runners.</p>
+</div></section>
 </main>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 IronBCorporation · <a href="mailto:support.ironbcorp@gmail.com">support.ironbcorp@gmail.com</a></span>
+  <nav aria-label="Footer"><a href="privacy_policy.html">Privacy policy</a><a href="../#games">More games</a></nav>
+</div></footer>
 <script src="../play.js"></script>
 </body>
 </html>

@@ -4,3 +4,4 @@
 
 ## Games
 - [Roll Rush: 3D Rolling Ball Run](https://ironb2412.github.io/rollrush/): free 3D rolling ball game for Android. Steer a ball with one finger through 300 levels in 12 worlds, dodge traps, chain combos and smash the finish wall up to x10. Boss level in every world, 10 power-ups, 36 balls to collect. Google Play: https://play.google.com/store/apps/details?id=com.ironbcorporation.rollrush
+- [Jelly Hop: Island Jump](https://ironb2412.github.io/jellyhop/): one-touch jumping game for Android, coming soon to Google Play. Hold to charge, release to hop a jelly across floating sky islands in endless levels.
